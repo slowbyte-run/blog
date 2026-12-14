@@ -97,7 +97,7 @@
   },
   "docker-build-proxy": {
     "title": "Docker 网络代理配置：让容器和构建过程使用宿主机代理",
-    "summary": "在 Linux 环境中配置 Docker 构建阶段和容器运行阶段的网络代理，理解宿主机代理不会自动传递到 Docker 的原因。"
+    "summary": "区分 Docker 守护进程、镜像构建和容器运行的代理配置，并说明容器如何访问 Linux 宿主机上的代理。"
   },
   "cook-rag": {
     "title": "从结构化 Chunking 到 GraphRAG 的食谱知识检索系统设计",
@@ -135,14 +135,6 @@
     "title": "CAIP 2024 省赛（本科组）",
     "summary": "CAIP 2024 省赛（本科组）5833-5837 五题题解，覆盖模拟、字符串、BFS 与背包。"
   },
-  "atcoder-abc417": {
-    "title": "AtCoder Beginner Contest 417",
-    "summary": "AtCoder Beginner Contest 417 的 A-F 题解与思路。"
-  },
-  "atcoder-abc416": {
-    "title": "AtCoder Beginner Contest 416",
-    "summary": "AtCoder Beginner Contest 416 的 A-E 题解与思路。"
-  },
   "cnblogs-18790660": {
     "title": "Contest3924 - 计科23级算法设计与分析平时作业-03",
     "summary": "计科算法作业：Knight Moves 等 BFS 最短路径模板题。"
@@ -162,6 +154,14 @@
   "cnblogs-18762083": {
     "title": "Contest3897 - 计科23级算法设计与分析上机作业-01",
     "summary": "计科算法作业：整除判断等模拟题。"
+  },
+  "atcoder-abc417": {
+    "title": "AtCoder Beginner Contest 417",
+    "summary": "AtCoder Beginner Contest 417 的 A-F 题解与思路。"
+  },
+  "atcoder-abc416": {
+    "title": "AtCoder Beginner Contest 416",
+    "summary": "AtCoder Beginner Contest 416 的 A-E 题解与思路。"
   },
   "algo-xor-properties": {
     "title": "异或运算的重要性质",
